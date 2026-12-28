@@ -1,0 +1,22 @@
+I=[-0.5,0.5] s=0.05 rho=0.98 n=1000: max_I lambda - (2/pi) log n = 0.15401   formula for this v 0.15222   limit -0.04805
+I=[-0.5,0.5] s=0.05 rho=0.98 n=6000: max_I lambda - (2/pi) log n = 0.15194   formula for this v 0.15222   limit -0.04805
+I=[-0.5,0.5] s=0.03 rho=0.995 n=1000: max_I lambda - (2/pi) log n = 0.07667   formula for this v 0.06032   limit -0.04805
+I=[-0.5,0.5] s=0.03 rho=0.995 n=6000: max_I lambda - (2/pi) log n = 0.06261   formula for this v 0.06032   limit -0.04805
+I=[-0.5,0.5] s=0.02 rho=0.998 n=1000: max_I lambda - (2/pi) log n = 0.04971   formula for this v 0.02600   limit -0.04805
+I=[-0.5,0.5] s=0.02 rho=0.998 n=6000: max_I lambda - (2/pi) log n = 0.02958   formula for this v 0.02600   limit -0.04805
+   Chebyshev nodes, n=2000: 0.52125 (expected 0.52125)
+I=[-0.2,0.2] s=0.05 rho=0.98 n=1000: max_I lambda - (2/pi) log n = -0.38494   formula for this v -0.38754   limit -0.64878
+I=[-0.2,0.2] s=0.05 rho=0.98 n=6000: max_I lambda - (2/pi) log n = -0.38627   formula for this v -0.38754   limit -0.64878
+I=[-0.2,0.2] s=0.03 rho=0.995 n=1000: max_I lambda - (2/pi) log n = -0.48107   formula for this v -0.50063   limit -0.64878
+I=[-0.2,0.2] s=0.03 rho=0.995 n=6000: max_I lambda - (2/pi) log n = -0.49796   formula for this v -0.50063   limit -0.64878
+I=[-0.2,0.2] s=0.02 rho=0.998 n=1000: max_I lambda - (2/pi) log n = -0.51798   formula for this v -0.54705   limit -0.64878
+I=[-0.2,0.2] s=0.02 rho=0.998 n=6000: max_I lambda - (2/pi) log n = -0.54106   formula for this v -0.54705   limit -0.64878
+   Chebyshev nodes, n=2000: 0.52125 (expected 0.52125)
+I=[-0.3,0.7] s=0.05 rho=0.98 n=1000: max_I lambda - (2/pi) log n = 0.20289   formula for this v 0.19616   limit -0.02987
+I=[-0.3,0.7] s=0.05 rho=0.98 n=6000: max_I lambda - (2/pi) log n = 0.19744   formula for this v 0.19616   limit -0.02987
+I=[-0.3,0.7] s=0.03 rho=0.995 n=1000: max_I lambda - (2/pi) log n = 0.10224   formula for this v 0.09097   limit -0.02987
+I=[-0.3,0.7] s=0.03 rho=0.995 n=6000: max_I lambda - (2/pi) log n = 0.09303   formula for this v 0.09097   limit -0.02987
+I=[-0.3,0.7] s=0.02 rho=0.998 n=1000: max_I lambda - (2/pi) log n = 0.08277   formula for this v 0.05231   limit -0.02987
+I=[-0.3,0.7] s=0.02 rho=0.998 n=6000: max_I lambda - (2/pi) log n = 0.05769   formula for this v 0.05231   limit -0.02987
+   Chebyshev nodes, n=2000: 0.52125 (expected 0.52125)
+OK

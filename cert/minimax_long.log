@@ -1,0 +1,24 @@
+# Output of code/minimax.py, 28 December 2026: minimax.py -0.5 0.5 8 16 32 64 128 256 512 1024; minimax.py 0 1 16 32 64 128 256 512; minimax.py -0.2 0.2 32 64 128 256 512
+# About 13 minutes of one processor in total. For n = 1024 only one starting configuration was used, for the other n between 7 and 14.
+I=[-0.5,0.5] n=8: max_I lambda - (2/pi) log n = 0.26587, limit -0.04805, excess 0.31392, nodes in I 4, dense sample lower by 5.3e-07  ok
+I=[-0.5,0.5] n=16: max_I lambda - (2/pi) log n = 0.16174, limit -0.04805, excess 0.20979, nodes in I 8, dense sample lower by 7.1e-07  ok
+I=[-0.5,0.5] n=32: max_I lambda - (2/pi) log n = 0.08646, limit -0.04805, excess 0.13452, nodes in I 14, dense sample lower by 7.7e-09  ok
+I=[-0.5,0.5] n=64: max_I lambda - (2/pi) log n = 0.03836, limit -0.04805, excess 0.08641, nodes in I 26, dense sample lower by 3.7e-08  ok
+I=[-0.5,0.5] n=128: max_I lambda - (2/pi) log n = 0.00229, limit -0.04805, excess 0.05035, nodes in I 48, dense sample lower by 5.7e-08  ok
+I=[-0.5,0.5] n=256: max_I lambda - (2/pi) log n = -0.01839, limit -0.04805, excess 0.02966, nodes in I 92, dense sample lower by 6.5e-08  ok
+I=[-0.5,0.5] n=512: max_I lambda - (2/pi) log n = -0.03134, limit -0.04805, excess 0.01672, nodes in I 178, dense sample lower by 6.0e-08  ok
+I=[-0.5,0.5] n=1024: max_I lambda - (2/pi) log n = -0.03806, limit -0.04805, excess 0.01000, nodes in I 352, dense sample lower by 2.7e-07  ok
+OK
+I=[0,1] n=16: max_I lambda - (2/pi) log n = 0.25465, limit 0.13958, excess 0.11507, nodes in I 10, dense sample lower by 1.4e-08  ok
+I=[0,1] n=32: max_I lambda - (2/pi) log n = 0.20289, limit 0.13958, excess 0.06331, nodes in I 18, dense sample lower by 5.5e-09  ok
+I=[0,1] n=64: max_I lambda - (2/pi) log n = 0.17992, limit 0.13958, excess 0.04034, nodes in I 35, dense sample lower by 5.7e-10  ok
+I=[0,1] n=128: max_I lambda - (2/pi) log n = 0.16145, limit 0.13958, excess 0.02188, nodes in I 67, dense sample lower by 4.6e-09  ok
+I=[0,1] n=256: max_I lambda - (2/pi) log n = 0.15239, limit 0.13958, excess 0.01281, nodes in I 132, dense sample lower by 6.3e-09  ok
+I=[0,1] n=512: max_I lambda - (2/pi) log n = 0.14666, limit 0.13958, excess 0.00709, nodes in I 260, dense sample lower by 1.9e-08  ok
+OK
+I=[-0.2,0.2] n=32: max_I lambda - (2/pi) log n = -0.34097, limit -0.64878, excess 0.30781, nodes in I 7, dense sample lower by 5.2e-07  ok
+I=[-0.2,0.2] n=64: max_I lambda - (2/pi) log n = -0.45416, limit -0.64878, excess 0.19463, nodes in I 12, dense sample lower by 2.2e-06  ok
+I=[-0.2,0.2] n=128: max_I lambda - (2/pi) log n = -0.52961, limit -0.64878, excess 0.11917, nodes in I 20, dense sample lower by 3.4e-07  ok
+I=[-0.2,0.2] n=256: max_I lambda - (2/pi) log n = -0.57837, limit -0.64878, excess 0.07041, nodes in I 38, dense sample lower by 2.6e-06  ok
+I=[-0.2,0.2] n=512: max_I lambda - (2/pi) log n = -0.60758, limit -0.64878, excess 0.04120, nodes in I 72, dense sample lower by 1.5e-07  ok
+OK

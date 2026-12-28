@@ -1,0 +1,5 @@
+r=0 lower bound -0.46645: proved (Rayleigh quotient in [-0.466431619304, -0.466431619304])
+r=0 upper bound -0.46600: proved (18343 boxes)
+r=1/2 lower bound -1.78854: proved (Rayleigh quotient in [-1.78852879118, -1.78852879118])
+r=1/2 upper bound -1.78806: proved (18085 boxes)
+OK

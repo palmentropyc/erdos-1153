@@ -1,0 +1,8 @@
+lower bound raised to -0.46600: rejected as expected
+upper bound lowered to -0.46650: rejected as expected
+psi_upper with a sign change: rejected as expected
+constant used as psi_upper: rejected as expected
+r = 1/2: upper bound lowered to -1.7881: rejected as expected
+r = 1/2: lower bound raised to -1.78852: rejected as expected
+empty certificate: rejected as expected
+OK

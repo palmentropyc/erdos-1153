@@ -1,0 +1,5 @@
+I=[-0.5,0.5] n=8: max_I lambda - (2/pi) log n = 0.26587, limit -0.04805, excess 0.31392, nodes in I 4, dense sample lower by 5.3e-07  ok
+I=[-0.5,0.5] n=16: max_I lambda - (2/pi) log n = 0.16174, limit -0.04805, excess 0.20979, nodes in I 8, dense sample lower by 7.1e-07  ok
+I=[-0.5,0.5] n=32: max_I lambda - (2/pi) log n = 0.08646, limit -0.04805, excess 0.13452, nodes in I 14, dense sample lower by 7.7e-09  ok
+I=[-0.5,0.5] n=64: max_I lambda - (2/pi) log n = 0.03836, limit -0.04805, excess 0.08641, nodes in I 26, dense sample lower by 3.7e-08  ok
+OK

@@ -1,0 +1,8 @@
+I=[-0.5,0.5] h: Galerkin 0.894264  step functions 0.894376 0.894305 0.894279 0.894269  limit constant (2/pi)(gamma+log(4/pi)-h) = -0.048054
+I=[0.0,1.0] h: Galerkin 0.599535  step functions 0.599568 0.599547 0.599539 0.599536  limit constant (2/pi)(gamma+log(4/pi)-h) = 0.139576
+I=[-0.9,0.3] h: Galerkin 0.608772  step functions 0.608909 0.608824 0.608792 0.608780  limit constant (2/pi)(gamma+log(4/pi)-h) = 0.133695
+I=[0.5,0.9] h: Galerkin 1.456158  step functions 1.456280 1.456203 1.456175 1.456164  limit constant (2/pi)(gamma+log(4/pi)-h) = -0.405767
+I=[-0.05,0.05] h: Galerkin 3.228653  step functions 3.228759 3.228692 3.228667 3.228658  limit constant (2/pi)(gamma+log(4/pi)-h) = -1.534173
+I=[-1.0,1.0] h: Galerkin 0.000000  step functions -0.000000 -0.000000 -0.000000 -0.000000  limit constant (2/pi)(gamma+log(4/pi)-h) = 0.521252
+h([-r,r])-log(1/r) at r=1e-5: 0.233215
+OK
