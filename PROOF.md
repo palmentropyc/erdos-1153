@@ -35,6 +35,7 @@ Notation: H_N = 1 + 1/2 + ... + 1/N, H_0 = 0; p_N = sqrt(N+1/2) P_N are the orth
 
 So the best additive constant in Tao's theorem, that is the infimum C*(I) of all C for which max_I λ_X ≥ (2/π) log n - C
 holds for all n ≥ n(C,I) and all X, is C*(I) = (2/π)(h(I) - γ - log(4/π)).
+Check with the known case: for I = [-1,1] we have h(I) = 0 (Theorem 2(a)), and the constant is (2/π)(γ + log(4/π)) = 0.52125…, the value of Vértesi.
 
 **Theorem 2 (size of h).** Let ω(I) = (1/π) ∫_I dx/sqrt(1-x²).
 (a) h([-1,1]) = 0, and h(I) > 0 for every other I.
@@ -223,6 +224,8 @@ Inserting the definitions, T_{jk} = K_{jk} exp(α_j - β_k - Z_{jk}) exactly. By
 
     G(x) = (φ(x)/π) [ 2(log n + γ + 2 log 2) φ(x) + Φ(x) ],   Φ(x) = ∫_R ( F_x(v) - 1_{|v|<1} φ(x) ) dv/|v|.
 
+By (2.7) with [s,t] = J' the total variation of s on J' is at most n + O(n^{3/4} log n), so F_x(v) = 0 for |v| > 1 + O(n^{-1/4} log n), and the part |v| ≥ 1 of the integral
+for Φ(x) is O(n^{-1/4} log n).
 Then sum_k K_{jk} = G(y_j) + φ(y_j) O(n^{-1/4} log² n) and sum_j K_{jk} = G(x_k) + φ(x_k) O(n^{-1/4} log² n). For the first: by (2.9) and the Lipschitz
 bound of F, φ(x_k)κ(y_j,x_k) = F_{y_j}((k-j-1/2)/n) + O(n^{-1/4} log n), and the values F((k-j-1/2)/n) with x_k outside J (or k not in 1..n) vanish for
 large n, because supp φ is in the interior of J. Then use sum_{|r|<n} 1/|r| = 2(log n + γ + 2 log 2) + O(1/n) over half-integers r, and
@@ -237,7 +240,8 @@ sum K_{jk}(α_j-β_k) = sum_j G(y_j)α_j - sum_k G(x_k)β_k + O(n^{3/4} log³ n)
 The bracket is O(n^{3/4} log³ n) by Lemma 3. H is Lipschitz with constant O(log² n) (φ divides G, and φ' log φ is bounded because
 |φ'|² ≤ 2 φ max|φ''|), and the x_k and y_j interlace, so the difference of the two sums is O(log² n).
 
-**(c) The term with Z.** Let R_0 = n^{7/8}. If |r_{jk}| > R_0, then Z_{jk} = O(n^{-1/8} log n) by (2.9), and these pairs contribute O(n^{7/8} log² n). Let
+**(c) The term with Z.** Let R_0 = n^{7/8}. If |r_{jk}| > R_0, then Z_{jk} = O(n^{3/4} log n/|r_{jk}|) by (2.9). For each r at most n pairs have r_{jk} = r, and K_{jk} = O(1/|r_{jk}|),
+so these pairs contribute O(n · n^{3/4} log n · sum_{r > R_0} r^{-2}) = O(n^{7/8} log n). Let
 0 < r ≤ R_0 be a half-integer and consider all pairs with r_{jk} = r or r_{jk} = -r *together*. Let p_{jk} = φ(y_j)φ(x_k)κ(y_j,x_k), Δ_{jk} = |s(y_j)-s(x_k)|. In such pairs
 |y_j-x_k| = O(n^{-1/8}), so p_{jk} = φ(x_k)² + O(n^{-1/8}), and P_r := sum p_{jk} = 2𝒩 + O(n^{7/8}) by (2.7).
 A point v in (x_l,y_l) lies between y_j and x_k for exactly r+1/2 pairs with r_{jk} = r and r-1/2 pairs with r_{jk} = -r; for v in (y_l,x_{l+1}) the numbers are
@@ -245,7 +249,7 @@ r-1/2 and r+1/2. In both cases the total is 2r. Integrating in the variable s, s
 
     sum p_{jk} log(Δ_{jk}/r) ≤ P_r log( sum p_{jk}Δ_{jk} / (rP_r) ) ≤ C n^{7/8}.
 
-Dividing by πr and summing over r ≤ R_0: sum K_{jk}Z_{jk} ≤ C n^{7/8} log² n.
+Dividing by πr and summing over r ≤ R_0: sum K_{jk}Z_{jk} ≤ C n^{7/8} log n.
 
 **(d) Conclusion.** By (2.10), (2.11), (a)-(c), (2.7) and Λ ≤ log n: Λ𝒩 ≥ ∫ Gτ dx - C n^{7/8} log³ n. To compute ∫Gτ, substitute
 nv = s(x')-s(x) in Φ. As κ/|s-s'| = 1/((ττ')^{1/2}|x-x'|) and φτ^{1/2} = n^{1/2}ψ, and since |v| > ε corresponds to |x'-x| > εn/τ(x) up to a relative error O(ε),
